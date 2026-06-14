@@ -1,0 +1,128 @@
+.amenities {
+
+
+  &__layout {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    &--tagline {
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+
+    &-image {
+      transition: transform 0.4s ease;
+
+      &-wrap {
+        overflow: hidden;
+      }
+
+      &:hover {
+        transform: scale(1.1);
+      }
+
+      &-pool {
+        width: 645px;
+      }
+
+      &-dining {
+        width: 422px;
+      }
+
+      &-entertainment {
+        width: 720px;
+      }
+
+      &-wellness {
+        width: 440px;
+      }
+
+
+    }
+
+    &-content {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 420px;
+
+      &-pool {
+        max-width: 425px;
+      }
+
+      &-dining,&-entertainment {
+        max-width: 420px;
+      }
+
+      &-wellness {
+        max-width: 440px;
+      }
+
+    }
+
+    &-category {
+      font-size: 16px;
+      letter-spacing: 30%;
+      text-transform: uppercase;
+      color: var(--primary-color);
+    }
+
+    &-title {
+      font-size: 28px;
+      letter-spacing: 5%;
+      color: var(--text-light);
+    }
+
+    &-desc {
+      font-size: 20px;
+      color: var(--text-muted);
+    }
+
+    &-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 8px;
+      font-size: 16px;
+      color: var(--text-muted);
+      border-bottom: 1px solid rgba(133, 101, 71, 0.4);
+
+      &:hover{
+        color: var(--text-light)
+      }
+
+
+      &-arrow {
+        margin-right: 16px;
+      }
+    }
+  }
+
+  &__tagline {
+  width: 900px;
+
+    &-text {
+      font-size: 80px;
+      letter-spacing: -0.04em;
+      color: var(--text-light);
+      line-height: 88%;
+    }
+
+    span {
+      font-size: 72px;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+.booking-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  padding-bottom: 48px;
+
+  &__header {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding-block: 28px;
+    border-bottom: 1px solid #4C4742;
+  }
+
+  &__cancel-btn {
+    padding: 16px 28px;
+    border: 1px solid #857F7A;
+    background: none;
+    color: var(--text-light);
+    font-size: 16px;
+  }
+
+  &__main {
+    padding-top: 30px;
+  }
+}
+

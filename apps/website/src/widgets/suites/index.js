@@ -1,0 +1,1 @@
+export { default as Suites } from './ui/suites.astro';

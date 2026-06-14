@@ -1,0 +1,136 @@
+.language {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.language__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+
+  padding: 8px 10px;
+
+  border: 1px solid rgba(248, 241, 237, 0.1);
+  border-radius: 999px;
+
+  background: rgba(12, 10, 8, 0.14);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+
+  color: rgba(248, 241, 237, 0.9);
+
+  font-family: "Libre Baskerville", serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.06em;
+
+  cursor: pointer;
+
+  transition:
+          color 0.3s ease,
+          background 0.3s ease,
+          border-color 0.3s ease;
+
+  &:hover {
+    color: rgba(248, 241, 237, 1);
+    background: rgba(12, 10, 8, 0.22);
+    border-color: rgba(248, 241, 237, 0.18);
+  }
+
+  &.is-open {
+    background: rgba(12, 10, 8, 0.26);
+    border-color: rgba(248, 241, 237, 0.18);
+
+    .language__chevron {
+      transform: rotate(180deg);
+    }
+  }
+}
+
+.language__chevron {
+  font-size: 11px;
+  line-height: 1;
+  opacity: 0.8;
+
+  transform: translateY(-1px);
+  transition: transform 0.3s ease;
+}
+
+.language__menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  z-index: 20;
+
+  min-width: 74px;
+  padding: 6px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  border: 1px solid rgba(248, 241, 237, 0.12);
+  border-radius: 14px;
+
+  background: rgba(12, 10, 8, 0.72);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  box-shadow:
+          0 12px 32px rgba(0, 0, 0, 0.28),
+          inset 0 1px 0 rgba(248, 241, 237, 0.08);
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-6px);
+
+  transition:
+          opacity 0.25s ease,
+          visibility 0.25s ease,
+          transform 0.25s ease;
+
+  &.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+}
+
+.language__option {
+  width: 100%;
+
+  padding: 8px 10px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: transparent;
+  color: rgba(248, 241, 237, 0.68);
+
+  font-family: "Libre Baskerville", serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.06em;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+          color 0.25s ease,
+          background 0.25s ease;
+
+  &:hover {
+    color: rgba(248, 241, 237, 1);
+    background: rgba(248, 241, 237, 0.08);
+  }
+
+  &.is-active {
+    color: rgba(248, 241, 237, 1);
+    background: rgba(225, 161, 112, 0.14);
+  }
+}

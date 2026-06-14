@@ -1,0 +1,31 @@
+
+.rdp-root {
+  --rdp-accent-color: #663600;
+
+  --rdp-range_start-background: #8a4f00;
+  --rdp-range_start-color: #ffffff;
+
+  --rdp-range_end-background: #8a4f00;
+  --rdp-range_end-color: #ffffff;
+
+  --rdp-range_middle-background-color: rgba(138, 79, 0, 0.15);
+  --rdp-range_middle-color: #e6dfd8;
+
+  --rdp-selected-border: 1px solid var(--rdp-accent-color);
+  --rdp-day_button-height: 32px;
+  --rdp-day_button-width: 32px;
+  --rdp-day-height: 32px;
+  --rdp-day-width: 32px;
+
+  padding: 0 12px;
+  height: 260px;
+}
+
+.rdp-caption_label {
+  font-size: 14px;
+}
+
+.rdp-weekday {
+  color: var(--text-muted);
+  padding: 4px 0;
+}

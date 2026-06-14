@@ -1,0 +1,1 @@
+export { default as Amenities } from './ui/amenities.astro';

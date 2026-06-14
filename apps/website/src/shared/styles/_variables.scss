@@ -1,0 +1,32 @@
+:root {
+  --container-width-default: 1232px;
+  --container-padding-x: 104px;
+  --section-padding-y: 80px;
+
+  //Fonts
+  --font-family: 'Libre Baskerville', sans-serif;
+
+  //Color
+  --bg-dark: #030202;
+  --bg: #0C0A08;
+  --bg-light: #171717;
+
+  --text-dark: #0E0A07;
+  --text-dark-muted: #4C4742;
+  --text-light : #F8F1ED;
+  --text-muted: #B5AFAA;
+
+  --highlight: #68635E;
+  --border: #4C4742;
+  --border-muted: #322D29;
+
+  --primary-color: #E1A170;
+  --primary-hard: #663600;
+  --secondary-color: #71BBEA;
+  --secondary-hard: #004461;
+
+  --danger-color: #BB928B;
+  --warning-color: #A6A17D;
+  --success-color: #85A894;
+  --info-color: #8DA0BF;
+}

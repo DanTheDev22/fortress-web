@@ -1,0 +1,115 @@
+.booking__bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 32px;
+  padding: 32px 20px;
+  border-radius: 32px;
+  transition: box-shadow 0.4s ease, transform 0.4s ease;
+  overflow: visible;
+  position: relative;
+
+  &.is-highlighted {
+    box-shadow: 0 0 0 2px rgba(225, 161, 112, 0.4),
+    0 0 40px rgba(225, 161, 112, 0.25);
+    transform: scale(1.01);
+  }
+
+  background:
+          linear-gradient(
+                          180deg,
+                          transparent 0%,
+                          rgba(0, 0, 0, 0.15) 55%,
+                          rgba(3, 2, 2, 0.75) 100%
+          ),
+          rgba(102, 54, 0, 0.20);
+
+  backdrop-filter:
+          blur(22px)
+          saturate(160%);
+
+  -webkit-backdrop-filter:
+          blur(22px)
+          saturate(160%);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+          inset 0 1px 0 rgba(255,255,255,0.08),
+          0 20px 60px rgba(0,0,0,0.35);
+}
+
+.booking__divider {
+  width: 1px;
+  height: 60px;
+  background : #857F7A;
+  opacity: 0.4;
+}
+
+.booking__button {
+  padding: 20px 12px;
+  background: var(--primary-hard);
+  border: 1px solid rgba(133, 127, 122, 0.4);
+  color: var(--text-light);
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.booking__section {
+  position: relative;
+}
+
+.booking__trigger {
+  display: flex;
+  justify-content: start;
+  text-decoration: none;
+  flex-direction: column;
+  gap: 8px;
+  align-items: start;
+  background: transparent;
+  border: none;
+  outline: none;
+
+  &-label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--text-muted);
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  &-value {
+    font-size: 16px;
+    color: var(--text-light);
+  }
+}
+
+.booking__panel {
+  position: absolute;
+  top: calc(100% + 6px); // ← drops it below the bar with a small gap
+  left: 0;
+  z-index: 100;
+  border-radius: 16px;
+  border: 1px solid #322D29;
+  background: linear-gradient(
+                  180deg,
+                  #1F1D1A 0%,
+                  #181614 100%
+  );
+
+  // Optional: add a subtle entrance animation
+  animation: panelReveal 0.2s ease forwards;
+}
+
+
+
+@keyframes panelReveal {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,234 @@
+.suites {
+  background: var(--bg-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+
+  &__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__heading {
+    font-size: 48px;
+    color: var(--text-light);
+  }
+
+  &__tagline {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 385px;
+    width: 100%;
+    text-align: right;
+  }
+}
+
+.suite-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 720px;
+  position: relative;
+  margin-left: -104px;
+  margin-right: -104px;
+
+  background-image:
+          linear-gradient(
+                          360deg,
+                          rgba(0, 0, 0, 0.5) 0%,
+                          rgba(0, 0, 0, 0.15) 60%,
+                          rgba(0, 0, 0, 0) 100%
+          ),
+          linear-gradient(
+                          90deg,
+                          rgba(0, 0, 0, 0.75) 0%,
+                          rgba(0, 0, 0, 0.35) 35%,
+                          rgba(0, 0, 0, 0) 100%
+          ),
+          url('/images/featured.webp');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block; // removes inline gap
+    position: absolute;
+    inset: 0;
+  }
+
+  &__content {
+    min-height: 420px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    height: 100%;
+
+  }
+
+  &__main-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: flex-start;
+    max-width: 492px;
+  }
+
+  &__label {
+    font-size: 16px;
+    letter-spacing: 5%;
+    color: var(--text-light);
+    padding-bottom: 16px;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    font-size: 40px;
+    color: var(--text-light);
+    white-space: nowrap;
+  }
+
+  &__description {
+    font-size: 16px;
+    color: var(--text-muted);
+  }
+
+  &__counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: var(--text-muted);
+
+    &-line {
+      width: 50px;
+      height: 1px;
+      background-color: var(--text-muted);
+    }
+  }
+}
+
+.suite-explore {
+  padding: 0;
+  background-color: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text-light);
+  font-size: 16px;
+  margin-top: 8px;
+
+  &__arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  }
+}
+
+.suite-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  &--image-right {
+    order: 1;
+    max-width: 750px;
+  }
+
+  &--image-left {
+    order: 0;
+    max-width: 950px;
+  }
+
+  &__image-wrap {
+    width: 100%;
+    height: 350px;
+    position: relative;
+    margin-left: -104px;
+    margin-right: -104px;
+    overflow: hidden;
+
+    &:hover .suite-card__image {
+      transform: scale(1.1);
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(
+                      360deg,
+                      rgba(0, 0, 0, 0.5) 0%,
+                      rgba(0, 0, 0, 0.15) 60%,
+                      rgba(0, 0, 0, 0) 100%
+      );
+    }
+  }
+
+  &__image {
+    width: 100%;
+    height: 100%;
+    transition: transform 0.4s ease;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    align-items: flex-start;
+    justify-content: center;
+    max-width: 415px;
+
+    &-narrow {
+      max-width: 315px;
+    }
+
+  }
+
+  &__main-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+  }
+
+  &__title {
+    font-size: 40px;
+    color: var(--text-light);
+  }
+
+  &__description {
+    font-size: 16px;
+    color: var(--text-muted);
+  }
+
+  &__counter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    color: var(--text-muted);
+
+    span:first-child {
+      color: var(--text-light);
+    }
+
+    &-line {
+      width: 50px;
+      height: 1px;
+      background-color: var(--text-muted);
+    }
+  }
+}
+
+.accent {
+  color: var(--primary-color);
+}

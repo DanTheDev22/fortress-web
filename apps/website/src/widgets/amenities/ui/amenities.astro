@@ -1,0 +1,133 @@
+---
+    import './amenities.scss'
+    import { Image } from 'astro:assets'
+---
+
+<section class="amenities section">
+    <div class="amenities__layout container">
+
+        <!-- Row 1 -->
+        <div class="amenities__row">
+            <article class="amenities__card">
+                <div class="amenities__card-image-wrap">
+                    <Image
+                            class="amenities__card-image amenities__card-image-pool"
+                            src="/images/amen1rep.avif"
+                            alt="Infinity pool overlooking the southern coastline"
+                            width={645}
+                            height={410}
+                    />
+                </div>
+
+                <div class="amenities__card-content amenities__card-content-pool">
+                    <span class="amenities__card-category">Wellness</span>
+                    <h2 class="amenities__card-title">Tide Pool Retreat</h2>
+                    <p class="amenities__card-desc">
+                        A salt-water sanctuary overlooking the southern coastline, designed for stillness at dusk.
+                    </p>
+                    <a href="#discover" class="amenities__card-link">
+                        Discover more
+                        <span class="amenities__card-link-arrow" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 11.2501C3.80109 11.2501 3.61032 11.3291 3.46967 11.4697C3.32902 11.6104 3.25 11.8012 3.25 12.0001C3.25 12.199 3.32902 12.3898 3.46967 12.5304C3.61032 12.6711 3.80109 12.7501 4 12.7501H13.25V18.0001C13.2501 18.1483 13.2942 18.2932 13.3766 18.4164C13.459 18.5396 13.5761 18.6356 13.7131 18.6924C13.85 18.7491 14.0007 18.7639 14.1461 18.735C14.2915 18.7062 14.4251 18.6348 14.53 18.5301L20.53 12.5301C20.6705 12.3894 20.7493 12.1988 20.7493 12.0001C20.7493 11.8013 20.6705 11.6107 20.53 11.4701L14.53 5.47007C14.4251 5.36532 14.2915 5.29399 14.1461 5.26511C14.0007 5.23622 13.85 5.25107 13.7131 5.30779C13.5761 5.3645 13.459 5.46053 13.3766 5.58374C13.2942 5.70696 13.2501 5.85183 13.25 6.00007V11.2501H4Z" fill="#F8F1ED"/>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+
+            </article>
+
+            <article class="amenities__card">
+                <div class="amenities__card-image-wrap">
+                    <Image
+                            class="amenities__card-image amenities__card-image-dining"
+                            src="/images/amen2.webp"
+                            alt="Candlelit dining room with warm stone and wooden beams"
+                            width={422}
+                            height={317}
+                    />
+                </div>
+                <div class="amenities__card-content amenities__card-content-dining">
+                    <span class="amenities__card-category">Dining</span>
+                    <h2 class="amenities__card-title">The Coastal Table</h2>
+                    <p class="amenities__card-desc">
+                        Seasonal Mediterranean dining served beneath warm stone and candlelight.
+                    </p>
+                    <a href="#discover" class="amenities__card-link">
+                        Discover more
+                        <span class="amenities__card-link-arrow" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 11.2501C3.80109 11.2501 3.61032 11.3291 3.46967 11.4697C3.32902 11.6104 3.25 11.8012 3.25 12.0001C3.25 12.199 3.32902 12.3898 3.46967 12.5304C3.61032 12.6711 3.80109 12.7501 4 12.7501H13.25V18.0001C13.2501 18.1483 13.2942 18.2932 13.3766 18.4164C13.459 18.5396 13.5761 18.6356 13.7131 18.6924C13.85 18.7491 14.0007 18.7639 14.1461 18.735C14.2915 18.7062 14.4251 18.6348 14.53 18.5301L20.53 12.5301C20.6705 12.3894 20.7493 12.1988 20.7493 12.0001C20.7493 11.8013 20.6705 11.6107 20.53 11.4701L14.53 5.47007C14.4251 5.36532 14.2915 5.29399 14.1461 5.26511C14.0007 5.23622 13.85 5.25107 13.7131 5.30779C13.5761 5.3645 13.459 5.46053 13.3766 5.58374C13.2942 5.70696 13.2501 5.85183 13.25 6.00007V11.2501H4Z" fill="#F8F1ED"/>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </article>
+        </div>
+
+        <!-- Tagline Row -->
+        <div class="amenities__row amenities__row--tagline">
+            <div class="amenities__tagline">
+                <h1 class="amenities__tagline-text">Every indulgence,<br> <span>considered.</span></h1>
+            </div>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="amenities__row">
+            <article class="amenities__card">
+                <div class="amenities__card-image-wrap">
+                    <Image
+                            class="amenities__card-image amenities__card-image-entertainment"
+                            src="/images/amen3.webp"
+                            alt="Private cinematic screening room with velvet seating"
+                            width={720}
+                            height={390}
+                    />
+                </div>
+                <div class="amenities__card-content amenities__card-content-entertainment">
+                    <span class="amenities__card-category">Entertainment</span>
+                    <h2 class="amenities__card-title">Screening Room</h2>
+                    <p class="amenities__card-desc">
+                        Private film evenings in an acoustically refined cinematic lounge.
+                    </p>
+                    <a href="#discover" class="amenities__card-link">
+                        Discover more
+                        <span class="amenities__card-link-arrow" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 11.2501C3.80109 11.2501 3.61032 11.3291 3.46967 11.4697C3.32902 11.6104 3.25 11.8012 3.25 12.0001C3.25 12.199 3.32902 12.3898 3.46967 12.5304C3.61032 12.6711 3.80109 12.7501 4 12.7501H13.25V18.0001C13.2501 18.1483 13.2942 18.2932 13.3766 18.4164C13.459 18.5396 13.5761 18.6356 13.7131 18.6924C13.85 18.7491 14.0007 18.7639 14.1461 18.735C14.2915 18.7062 14.4251 18.6348 14.53 18.5301L20.53 12.5301C20.6705 12.3894 20.7493 12.1988 20.7493 12.0001C20.7493 11.8013 20.6705 11.6107 20.53 11.4701L14.53 5.47007C14.4251 5.36532 14.2915 5.29399 14.1461 5.26511C14.0007 5.23622 13.85 5.25107 13.7131 5.30779C13.5761 5.3645 13.459 5.46053 13.3766 5.58374C13.2942 5.70696 13.2501 5.85183 13.25 6.00007V11.2501H4Z" fill="#F8F1ED"/>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </article>
+
+            <article class="amenities__card">
+                <div class="amenities__card-image-wrap">
+                    <Image
+                            class="amenities__card-image amenities__card-image-wellness"
+                            src="/images/amen4.webp"
+                            alt="Secluded thermal pool surrounded by white stone and olive tree"
+                            width={440}
+                            height={330}
+                    />
+                </div>
+                <div class="amenities__card-content amenities__card-content-wellness">
+                    <span class="amenities__card-category">Wellness</span>
+                    <h2 class="amenities__card-title">Stone Bath House</h2>
+                    <p class="amenities__card-desc">
+                        Experience the timeless ritual of thermal bathing in a serene stone sanctuary illuminated by natural light.
+                    </p>
+                    <a href="#discover" class="amenities__card-link">
+                        Discover more
+                        <span class="amenities__card-link-arrow" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 11.2501C3.80109 11.2501 3.61032 11.3291 3.46967 11.4697C3.32902 11.6104 3.25 11.8012 3.25 12.0001C3.25 12.199 3.32902 12.3898 3.46967 12.5304C3.61032 12.6711 3.80109 12.7501 4 12.7501H13.25V18.0001C13.2501 18.1483 13.2942 18.2932 13.3766 18.4164C13.459 18.5396 13.5761 18.6356 13.7131 18.6924C13.85 18.7491 14.0007 18.7639 14.1461 18.735C14.2915 18.7062 14.4251 18.6348 14.53 18.5301L20.53 12.5301C20.6705 12.3894 20.7493 12.1988 20.7493 12.0001C20.7493 11.8013 20.6705 11.6107 20.53 11.4701L14.53 5.47007C14.4251 5.36532 14.2915 5.29399 14.1461 5.26511C14.0007 5.23622 13.85 5.25107 13.7131 5.30779C13.5761 5.3645 13.459 5.46053 13.3766 5.58374C13.2942 5.70696 13.2501 5.85183 13.25 6.00007V11.2501H4Z" fill="#F8F1ED"/>
+                            </svg>
+                        </span>
+                    </a>
+                </div>
+            </article>
+        </div>
+
+    </div>
+</section>

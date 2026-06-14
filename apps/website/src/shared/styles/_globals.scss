@@ -1,0 +1,36 @@
+@use 'mixins';
+@use 'media';
+
+html {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+a,
+button,
+input,
+textarea,
+svg * {
+  transition-duration: 200ms;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+body {
+  @include mixins.fluid-text(16, 12);
+  font-family: var(--font-family), sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  width: 100%;
+
+}

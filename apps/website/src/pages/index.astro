@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../shared/layouts/BaseLayout.astro';
+import {Hero} from '../widgets/hero';
+import {Experience} from '../widgets/experience';
+import {Suites} from '../widgets/suites';
+import {Footer} from '../widgets/footer';
+import '../shared/styles/main.scss';
+import {Amenities} from "../widgets/amenities";
+import {Location} from "../widgets/location";
+---
+
+<BaseLayout
+        title="The Fortress | Luxury Suites"
+        description="Experience luxury at its finest."
+>
+    <main>
+        <Hero/>
+        <section id="experience"><Experience client:visible/></section>
+        <section id="suites"><Suites/></section>
+        <section id="amenities"><Amenities/></section>
+        <section id="location"><Location client:idle/></section>
+        <Footer/>
+    </main>
+</BaseLayout>

@@ -1,0 +1,1 @@
+export { default as PersonalDetailsForm } from './ui/PersonalDetailsForm.jsx';

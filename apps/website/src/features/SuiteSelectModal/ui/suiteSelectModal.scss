@@ -1,0 +1,46 @@
+.suite-select {
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 12px;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    align-items: center;
+    cursor: pointer;
+
+    &:hover {
+      scale: 1.05;
+    }
+  }
+
+  &__img {
+    border-radius: 4px;
+    width: 56px;
+    height: 40px;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__name {
+    display: block;
+    font-size: 15px;
+    color: var(--text-light);
+  }
+
+  &__price {
+    display: block;
+    font-size: 14px;
+    color: #E1A170;
+    white-space: nowrap;
+  }
+}

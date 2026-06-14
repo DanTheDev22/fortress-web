@@ -1,0 +1,78 @@
+---
+import {Header} from '../../header';
+import {BookingBar} from '../../../features/booking-bar'
+import './hero.scss'
+---
+
+<div class="hero ">
+
+    <video
+            class="hero__video"
+            autoplay
+            muted
+            loop
+            playsinline
+    >
+        <source src="/video/fortress-mallorca.mp4" type="video/mp4" />
+    </video>
+
+    <div class="hero__overlay">
+        <div class="hero__container container">
+            <Header client:load/>
+
+            <h1 class="hero__title">A 16th-Century Fortress.<br/>
+                Now a Once-in-a-Lifetime Stay.</h1>
+
+            <div class="hero__bottom">
+                <div class="social__proof">
+                    <p class="social__proof-text"> Malorca, Spain</p>
+                    <div class="social__rating">
+                        <p class="social__rating-text">4.9</p>
+                        <ul class="social__rating-list">
+                            <li class="social__rating-item">
+                                <svg width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.825 19L5.45 11.975L0 7.25L7.2 6.625L10 0L12.8 6.625L20 7.25L14.55 11.975L16.175 19L10 15.275L3.825 19Z" fill="#E1A170" fill-opacity="0.7"/>
+                                </svg>
+
+                            </li>
+                            <li class="social__rating-item">
+                                <svg width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.825 19L5.45 11.975L0 7.25L7.2 6.625L10 0L12.8 6.625L20 7.25L14.55 11.975L16.175 19L10 15.275L3.825 19Z" fill="#E1A170" fill-opacity="0.7"/>
+                                </svg>
+
+                            </li>
+                            <li class="social__rating-item">
+                                <svg width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.825 19L5.45 11.975L0 7.25L7.2 6.625L10 0L12.8 6.625L20 7.25L14.55 11.975L16.175 19L10 15.275L3.825 19Z" fill="#E1A170" fill-opacity="0.7"/>
+                                </svg>
+
+                            </li>
+                            <li class="social__rating-item">
+                                <svg width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.825 19L5.45 11.975L0 7.25L7.2 6.625L10 0L12.8 6.625L20 7.25L14.55 11.975L16.175 19L10 15.275L3.825 19Z" fill="#E1A170" fill-opacity="0.7"/>
+                                </svg>
+
+                            </li>
+                            <li class="social__rating-item">
+                                <svg width="20" height="19" viewBox="0 0 20 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3.825 19L5.45 11.975L0 7.25L7.2 6.625L10 0L12.8 6.625L20 7.25L14.55 11.975L16.175 19L10 15.275L3.825 19Z" fill="#E1A170" fill-opacity="0.7"/>
+                                </svg>
+
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <BookingBar client:load/>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    window.addEventListener('booking-panel-change', (e) => {
+        const bottom = document.querySelector('.hero__bottom');
+        if (!bottom) return;
+        bottom.classList.toggle('is-lifted', (e as CustomEvent).detail.open);
+    });
+</script>

@@ -1,0 +1,58 @@
+.step-indicator {
+  display: flex;
+  padding: 24px 32px;
+  align-items: center;
+  justify-content: space-between;
+
+  &__step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: #B5AFAA;
+
+    &--active {
+      color: #E1A170;
+    }
+  }
+
+  &__circle{
+    width: 50px;
+    height: 50px;
+    aspect-ratio: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-width: 2px;
+    border-style: solid;
+    border-color: inherit;
+    border-radius: 25px;
+  }
+
+  &__check {
+    color: var(--text-muted);
+  }
+
+  &__number {
+    font-size: 12px;
+    color: inherit;
+  }
+
+  &__label {
+    font-size: 12px;
+    letter-spacing: 3%;
+    text-transform: uppercase;
+    color: inherit;
+    white-space: nowrap;
+  }
+
+  &__connector {
+    width: 400px;
+    height: 1px;
+    background: #B5AFAA;
+
+    &--completed {
+      background: #E1A170;
+    }
+  }
+}

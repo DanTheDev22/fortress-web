@@ -1,0 +1,138 @@
+.personal-details {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start;
+  }
+
+  &__header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  &__title {
+    font-size: 36px;
+    color: var(--text-light);
+  }
+
+  &__subtitle {
+    font-size: 16px;
+    color: var(--text-muted);
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 42px;
+
+    &-wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+  }
+
+  &__field {
+    width: 560px;
+    padding: 24px 16px;
+    background: #171717;
+    border: 1px solid #857F7A;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+    &:focus-within {
+      border-color: var(--primary-color);
+      box-shadow: 0 0 0 3px rgba(225, 161, 112, 0.18);
+    }
+
+    &--error {
+      border-color: var(--danger-color);
+      box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.15);
+
+      &:focus-within {
+        border-color: var(--danger-color);
+        box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.22);
+      }
+    }
+
+    &--phone {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+  }
+
+  &__error {
+    display: block;
+    margin-top: 6px;
+    padding-left: 4px;
+    color: var(--danger-color);
+    font-size: 12px;
+    letter-spacing: 0.01em;
+    animation: errorFadeIn 0.18s ease;
+  }
+
+  @keyframes errorFadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  &__input {
+    width: 100%;
+    background: none;
+    border: none;
+    outline: none;
+    color: var(--text-light);
+    font-size: 14px;
+
+    &:-webkit-autofill,
+    &:-webkit-autofill:hover,
+    &:-webkit-autofill:focus {
+      -webkit-box-shadow: 0 0 0px 1000px #171717 inset;
+      -webkit-text-fill-color: var(--text-light);
+      transition: background-color 5000s ease-in-out 0s;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  &__btn {
+    padding: 24px 32px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    font-size: 14px;
+    border: none;
+
+    &-arrow {
+      color: var(--text-muted);
+    }
+
+    &--back {
+      background: none;
+      color: var(--text-muted);
+
+      &:hover {
+        border: 1px solid #663600;
+      }
+    }
+
+    &--continue {
+      background: #663600;
+      color: var(--text-light);
+
+    }
+  }
+}
