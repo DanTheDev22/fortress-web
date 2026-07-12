@@ -17,10 +17,6 @@ export default function LoginPage() {
 
       <div className="relative z-10 w-full max-w-xl">
         <LoginCard />
-
-        <footer className="mt-6 text-center text-xs text-zinc-500">
-          © Fortress Systems. All rights reserved.
-        </footer>
       </div>
     </main>
   );
