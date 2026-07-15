@@ -49,7 +49,7 @@ export function Sidebar({ navItems, activeKey }: SidebarProps) {
 
       <div className="border-t border-zinc-900/90 p-3">
         <Link
-          href="/settings"
+          href="dashboard/settings"
           className={`mb-1 flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left text-sm font-medium transition ${
             activeKey === "settings"
               ? "bg-zinc-950 text-amber-200"

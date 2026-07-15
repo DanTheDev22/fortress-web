@@ -3,7 +3,6 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Fortress Dashboard",
-  description: "UI-only dashboard built with Next.js and Tailwind CSS",
 };
 
 export default function RootLayout({
