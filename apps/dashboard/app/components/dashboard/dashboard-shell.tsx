@@ -11,9 +11,9 @@ type DashboardShellProps = {
   children: ReactNode;
 };
 
+
 export function DashboardShell({
   title,
-  subtitle = "Wednesday, July 8, 2026",
   activeNav,
   children,
 }: DashboardShellProps) {
@@ -23,7 +23,7 @@ export function DashboardShell({
         <Sidebar navItems={sidebarNavItems} activeKey={activeNav} />
 
         <div className="flex min-w-0 flex-1 flex-col">
-          <TopBar title={title} subtitle={subtitle} />
+          <TopBar title={title} />
           <main className="mx-auto w-full max-w-[1600px] space-y-6 px-4 py-5 sm:px-6 lg:px-8 xl:space-y-7 xl:py-7">
             {children}
           </main>

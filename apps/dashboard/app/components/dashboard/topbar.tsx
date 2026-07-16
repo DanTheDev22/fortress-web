@@ -9,10 +9,22 @@ import {
 
 type TopBarProps = {
   title: string;
-  subtitle: string;
 };
 
-export function TopBar({ title, subtitle }: TopBarProps) {
+const currentDay = new Date();
+const currentDate = currentDay.toLocaleDateString("en-US", {
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+});
+const currentTime = currentDay.toLocaleTimeString("en-US", {
+  hour: "numeric",
+  minute: "numeric",
+  hour12: true,
+});
+
+
+export function TopBar({ title }: TopBarProps) {
   return (
     <header className="sticky top-0 z-30 border-b border-zinc-900/90 bg-black/90 px-4 py-3 backdrop-blur md:px-6 lg:px-8">
       <div className="mx-auto flex w-full max-w-[1600px] flex-wrap items-center justify-between gap-3">
@@ -28,7 +40,7 @@ export function TopBar({ title, subtitle }: TopBarProps) {
 
           <div className="min-w-0 sm:flex sm:items-center sm:gap-4">
             <h1 className="truncate text-2xl font-semibold text-zinc-100">{title}</h1>
-            <p className="mt-0.5 hidden text-sm text-zinc-500 sm:block">{subtitle}</p>
+            <p className="mt-0.5 hidden text-sm text-zinc-500 sm:block">{`${currentDate} ${currentTime}`}</p>
           </div>
         </div>
 
